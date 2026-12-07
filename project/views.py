@@ -12,9 +12,9 @@ def project_index(request):
     return render(request, 'project_index.html', contex)
 
 
-def project_detils(request, pk):
+def project_detail(request, pk):
     projecte = project.objects.get(pk=pk)
     contex = {
         'project':projecte
     }
-    return render(request, 'project_detils.html', contex)
+    return render(request, 'project_detail.html', contex)

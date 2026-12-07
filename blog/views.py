@@ -25,7 +25,7 @@ def blog_category(request, category):
     return render(request, "blog_category.html", context)
 
 
-def blog_detil(request, pk):
+def blog_detail(request, pk):
     post = Post.objects.get(pk=pk)
     form = CommentForm()
 
@@ -45,4 +45,4 @@ def blog_detil(request, pk):
         'comments':comments,
         'form':form
     }
-    return render(request, 'blog_detil.html', context)
+    return render(request, 'blog_detail.html', context)
